@@ -1,0 +1,7 @@
+first_seen,last_seen,ip,rule,mitre,severity,count,evidence
+10:02:01,10:16:01,198.51.100.23,Scanner user-agent,T1595.002,Medium,65,Nikto/2.5.0
+10:02:02,10:03:47,198.51.100.23,Directory scanning (404 burst),T1595.003,Medium,54,54 requests returned 404
+10:15:25,10:16:01,198.51.100.23,SQL injection attempt,T1190,High,4,/products.php?id=1%27%20OR%20%271%27%3D%271
+10:40:04,10:41:58,198.51.100.23,Login brute force,T1110.001,High,41,"status codes: 200x1, 401x40"
+10:48:00,10:48:30,198.51.100.23,Admin access after brute force (possible compromise),T1078,Critical,2,/admin/ returned 200
+10:48:30,10:49:30,198.51.100.23,Web shell upload / use,T1505.003,Critical,3,POST /admin/upload.php
