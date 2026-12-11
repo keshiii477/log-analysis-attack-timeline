@@ -1,0 +1,9 @@
+Time,Activity,Technique,Tactic,Severity
+10:02:01,Scanner user-agent,T1595.002,Reconnaissance,Medium
+10:02:02,Directory scanning (404 burst),T1595.003,Reconnaissance,Medium
+10:15:25,SQL injection attempt,T1190,Initial Access,High
+10:40:04,Login brute force,T1110.001,Credential Access,High
+10:48:00,Admin access after brute force (possible compromise),T1078,Initial Access / Persistence,Critical
+10:48:30,Web shell upload / use,T1505.003,Persistence,Critical
+(28 days),SSH brute force (108 IPs),T1110.001,Credential Access,High/Medium
+(28 days),SSH password spraying (90 IPs),T1110.003,Credential Access,High/Medium
