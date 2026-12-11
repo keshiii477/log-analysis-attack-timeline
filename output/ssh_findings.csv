@@ -1,0 +1,199 @@
+first_seen,last_seen,source,ip,stage,mitre,severity,events,detail
+2018-01-03 10:07:06,2018-01-05 12:22:59,ssh,59.63.188.30,SSH brute force,T1110.001,High,28766,1 distinct usernames tried
+2018-01-02 19:15:56,2018-01-03 10:08:41,ssh,183.63.110.206,SSH brute force,T1110.001,High,17340,1 distinct usernames tried
+2017-12-12 02:13:17,2017-12-16 21:22:03,ssh,183.238.178.195,SSH brute force,T1110.001,High,14519,1 distinct usernames tried
+2018-01-01 08:48:42,2018-01-02 17:13:42,ssh,58.242.83.25,SSH brute force,T1110.001,High,14383,1 distinct usernames tried
+2017-12-30 04:23:07,2017-12-30 11:33:57,ssh,139.219.191.138,Password spraying / user enumeration,T1110.003,High,10852,51 distinct usernames tried
+2017-12-10 10:54:29,2017-12-10 17:19:17,ssh,183.62.140.253,Password spraying / user enumeration,T1110.003,High,10852,51 distinct usernames tried
+2017-12-11 17:27:35,2018-01-03 12:36:43,ssh,183.192.189.131,SSH brute force,T1110.001,High,8755,1 distinct usernames tried
+2017-12-17 00:26:20,2017-12-17 05:58:55,ssh,183.129.154.138,SSH brute force,T1110.001,High,8670,1 distinct usernames tried
+2018-01-01 14:23:31,2018-01-02 11:12:24,ssh,218.65.30.30,SSH brute force,T1110.001,High,8374,1 distinct usernames tried
+2017-12-11 17:39:18,2017-12-16 13:56:37,ssh,183.63.172.52,SSH brute force,T1110.001,High,7506,1 distinct usernames tried
+2018-01-03 15:01:58,2018-01-04 12:17:10,ssh,218.87.109.156,SSH brute force,T1110.001,High,7135,1 distinct usernames tried
+2018-01-01 20:32:23,2018-01-02 11:31:34,ssh,182.100.67.120,SSH brute force,T1110.001,High,6179,1 distinct usernames tried
+2017-12-13 03:18:41,2017-12-15 05:32:36,ssh,14.116.171.251,SSH brute force,T1110.001,High,4462,1 distinct usernames tried
+2017-12-17 08:41:13,2017-12-17 11:08:22,ssh,183.129.170.130,SSH brute force,T1110.001,High,3880,1 distinct usernames tried
+2017-12-30 08:37:25,2018-01-05 07:32:31,ssh,182.100.67.52,SSH brute force,T1110.001,High,3413,1 distinct usernames tried
+2017-12-12 01:18:32,2018-01-07 05:56:52,ssh,193.201.224.232,SSH brute force,T1110.001,High,2992,1 distinct usernames tried
+2017-12-15 14:32:43,2017-12-15 16:26:53,ssh,183.238.25.86,SSH brute force,T1110.001,High,2065,1 distinct usernames tried
+2017-12-31 02:37:26,2017-12-31 07:19:03,ssh,218.65.30.126,SSH brute force,T1110.001,High,1820,1 distinct usernames tried
+2017-12-12 08:24:45,2017-12-12 09:29:15,ssh,183.57.42.19,SSH brute force,T1110.001,High,1655,1 distinct usernames tried
+2017-12-11 04:26:45,2018-01-04 23:56:02,ssh,119.7.221.129,Password spraying / user enumeration,T1110.003,High,1650,113 distinct usernames tried
+2017-12-10 13:20:24,2018-01-07 00:32:19,ssh,119.7.221.137,SSH brute force,T1110.001,High,1308,9 distinct usernames tried
+2017-12-10 10:04:54,2018-01-07 00:36:05,ssh,60.2.12.12,SSH brute force,T1110.001,High,995,3 distinct usernames tried
+2017-12-10 09:11:21,2018-01-06 14:04:34,ssh,103.99.0.122,Password spraying / user enumeration,T1110.003,High,930,19 distinct usernames tried
+2017-12-12 00:43:04,2017-12-12 01:15:54,ssh,183.129.173.73,SSH brute force,T1110.001,High,878,1 distinct usernames tried
+2018-01-02 05:40:07,2018-01-02 18:28:01,ssh,119.1.109.20,SSH brute force,T1110.001,High,859,2 distinct usernames tried
+2017-12-10 07:32:27,2018-01-07 13:38:16,ssh,123.235.32.19,SSH brute force,T1110.001,High,849,1 distinct usernames tried
+2018-01-05 03:40:11,2018-01-05 04:13:20,ssh,115.238.230.180,Password spraying / user enumeration,T1110.003,High,839,158 distinct usernames tried
+2017-12-10 13:07:35,2017-12-10 14:08:46,ssh,81.144.235.98,SSH brute force,T1110.001,High,777,1 distinct usernames tried
+2017-12-10 08:24:45,2018-01-07 14:17:35,ssh,5.188.10.180,Password spraying / user enumeration,T1110.003,High,646,15 distinct usernames tried
+2018-01-02 11:04:01,2018-01-02 11:54:11,ssh,183.192.189.133,SSH brute force,T1110.001,High,614,1 distinct usernames tried
+2018-01-02 09:08:56,2018-01-02 09:33:37,ssh,139.219.239.13,SSH brute force,T1110.001,High,586,9 distinct usernames tried
+2017-12-11 03:44:40,2017-12-23 09:59:26,ssh,115.71.16.143,Password spraying / user enumeration,T1110.003,High,569,212 distinct usernames tried
+2017-12-10 12:23:56,2018-01-07 13:11:37,ssh,5.188.10.182,Password spraying / user enumeration,T1110.003,High,557,15 distinct usernames tried
+2017-12-17 06:55:06,2018-01-05 15:24:09,ssh,114.112.48.155,SSH brute force,T1110.001,High,506,2 distinct usernames tried
+2017-12-13 21:22:32,2018-01-07 16:21:28,ssh,185.222.209.151,SSH brute force,T1110.001,High,503,9 distinct usernames tried
+2017-12-11 05:58:11,2018-01-07 02:41:27,ssh,5.188.10.156,Password spraying / user enumeration,T1110.003,High,464,15 distinct usernames tried
+2018-01-02 15:28:04,2018-01-02 16:12:30,ssh,183.65.30.2,Password spraying / user enumeration,T1110.003,High,459,52 distinct usernames tried
+2018-01-01 02:12:08,2018-01-02 07:46:09,ssh,117.52.87.214,Password spraying / user enumeration,T1110.003,High,442,37 distinct usernames tried
+2017-12-13 19:13:06,2017-12-23 03:18:03,ssh,203.190.163.125,Password spraying / user enumeration,T1110.003,High,442,37 distinct usernames tried
+2017-12-31 07:22:00,2017-12-31 08:12:44,ssh,1.34.138.144,Password spraying / user enumeration,T1110.003,High,418,52 distinct usernames tried
+2017-12-16 10:28:52,2018-01-03 14:06:51,ssh,185.165.29.57,Password spraying / user enumeration,T1110.003,High,417,20 distinct usernames tried
+2017-12-30 23:24:52,2017-12-30 23:56:48,ssh,123.249.20.41,SSH brute force,T1110.001,High,401,2 distinct usernames tried
+2017-12-17 22:29:57,2018-01-04 18:46:45,ssh,218.31.113.113,SSH brute force,T1110.001,High,392,1 distinct usernames tried
+2017-12-12 04:26:24,2017-12-12 04:41:20,ssh,42.159.145.29,Password spraying / user enumeration,T1110.003,High,384,121 distinct usernames tried
+2017-12-31 08:41:37,2017-12-31 09:16:21,ssh,95.188.84.199,Password spraying / user enumeration,T1110.003,High,371,77 distinct usernames tried
+2017-12-11 08:09:35,2018-01-07 10:19:55,ssh,181.214.87.4,Password spraying / user enumeration,T1110.003,High,356,17 distinct usernames tried
+2017-12-29 18:44:01,2018-01-06 22:30:41,ssh,218.65.30.124,SSH brute force,T1110.001,High,338,1 distinct usernames tried
+2017-12-11 05:12:27,2017-12-11 05:43:41,ssh,103.217.152.20,Password spraying / user enumeration,T1110.003,High,331,37 distinct usernames tried
+2017-12-20 11:04:08,2017-12-20 11:55:04,ssh,173.82.194.233,Password spraying / user enumeration,T1110.003,High,326,51 distinct usernames tried
+2017-12-16 16:26:21,2018-01-04 22:01:22,ssh,202.107.104.119,Password spraying / user enumeration,T1110.003,High,323,14 distinct usernames tried
+2017-12-15 10:46:10,2018-01-01 08:21:22,ssh,185.165.29.140,Password spraying / user enumeration,T1110.003,High,308,44 distinct usernames tried
+2018-01-04 15:58:27,2018-01-04 16:42:25,ssh,218.65.30.123,SSH brute force,T1110.001,High,302,1 distinct usernames tried
+2017-12-31 23:51:09,2018-01-04 03:19:29,ssh,202.107.207.123,Password spraying / user enumeration,T1110.003,High,301,142 distinct usernames tried
+2017-12-12 03:16:29,2018-01-07 02:18:08,ssh,124.68.10.20,SSH brute force,T1110.001,High,294,3 distinct usernames tried
+2018-01-06 02:09:52,2018-01-06 02:50:13,ssh,218.65.30.43,SSH brute force,T1110.001,High,280,1 distinct usernames tried
+2018-01-02 04:34:38,2018-01-03 21:09:29,ssh,222.186.172.53,SSH brute force,T1110.001,High,264,1 distinct usernames tried
+2018-01-07 12:00:07,2018-01-07 12:24:04,ssh,116.12.136.3,SSH brute force,T1110.001,High,256,4 distinct usernames tried
+2018-01-03 04:12:31,2018-01-03 04:47:08,ssh,218.87.109.154,SSH brute force,T1110.001,High,242,1 distinct usernames tried
+2018-01-05 04:27:00,2018-01-05 04:58:55,ssh,218.65.30.122,SSH brute force,T1110.001,High,236,1 distinct usernames tried
+2017-12-30 15:50:32,2017-12-30 16:23:22,ssh,218.65.30.190,SSH brute force,T1110.001,High,226,1 distinct usernames tried
+2017-12-22 21:40:27,2017-12-22 22:41:08,ssh,183.129.255.34,Password spraying / user enumeration,T1110.003,High,205,82 distinct usernames tried
+2017-12-19 22:53:40,2018-01-02 14:23:52,ssh,80.211.140.229,SSH brute force,T1110.001,High,201,7 distinct usernames tried
+2018-01-07 14:39:01,2018-01-07 14:51:37,ssh,180.66.11.80,Password spraying / user enumeration,T1110.003,High,180,51 distinct usernames tried
+2018-01-05 15:32:15,2018-01-05 16:18:41,ssh,103.28.121.117,Password spraying / user enumeration,T1110.003,High,176,41 distinct usernames tried
+2018-01-04 16:50:52,2018-01-04 16:57:50,ssh,218.4.104.194,Password spraying / user enumeration,T1110.003,High,168,134 distinct usernames tried
+2017-12-18 14:03:16,2017-12-18 14:17:01,ssh,87.120.255.161,Password spraying / user enumeration,T1110.003,High,163,123 distinct usernames tried
+2017-12-12 17:09:00,2017-12-12 17:22:19,ssh,46.101.123.127,Password spraying / user enumeration,T1110.003,High,163,40 distinct usernames tried
+2017-12-17 01:34:46,2017-12-23 06:33:41,ssh,51.15.221.204,SSH brute force,T1110.001,High,160,3 distinct usernames tried
+2018-01-05 12:07:35,2018-01-06 08:27:06,ssh,182.100.67.4,SSH brute force,T1110.001,High,158,1 distinct usernames tried
+2017-12-15 15:39:16,2017-12-15 15:45:21,ssh,58.221.249.102,SSH brute force,T1110.001,High,153,4 distinct usernames tried
+2017-12-22 04:17:48,2017-12-22 04:29:22,ssh,185.165.29.160,Password spraying / user enumeration,T1110.003,High,153,28 distinct usernames tried
+2018-01-05 01:16:01,2018-01-07 08:07:25,ssh,212.237.45.42,SSH brute force,T1110.001,High,144,9 distinct usernames tried
+2017-12-10 07:07:45,2017-12-16 09:26:35,ssh,52.80.34.196,Password spraying / user enumeration,T1110.003,High,143,54 distinct usernames tried
+2017-12-17 03:41:54,2017-12-23 07:27:10,ssh,51.15.130.194,SSH brute force,T1110.001,High,142,3 distinct usernames tried
+2017-12-30 16:42:48,2017-12-30 17:01:51,ssh,218.65.30.40,SSH brute force,T1110.001,High,134,1 distinct usernames tried
+2017-12-17 07:41:49,2017-12-23 08:45:09,ssh,51.15.207.143,SSH brute force,T1110.001,High,131,3 distinct usernames tried
+2018-01-06 19:22:34,2018-01-06 19:38:30,ssh,218.65.30.61,SSH brute force,T1110.001,High,116,1 distinct usernames tried
+2018-01-05 12:33:10,2018-01-06 11:44:08,ssh,103.192.253.37,SSH brute force,T1110.001,High,114,1 distinct usernames tried
+2017-12-22 13:07:21,2017-12-22 14:22:50,ssh,190.58.255.229,Password spraying / user enumeration,T1110.003,High,111,34 distinct usernames tried
+2017-12-17 14:50:15,2017-12-23 03:08:23,ssh,183.96.119.62,Password spraying / user enumeration,T1110.003,High,107,48 distinct usernames tried
+2017-12-30 00:51:46,2018-01-07 14:39:24,ssh,51.15.199.66,SSH brute force,T1110.001,High,105,3 distinct usernames tried
+2017-12-11 13:18:01,2018-01-05 01:27:31,ssh,103.207.38.178,Password spraying / user enumeration,T1110.003,High,102,32 distinct usernames tried
+2017-12-31 02:25:12,2017-12-31 03:23:02,ssh,169.0.180.253,Password spraying / user enumeration,T1110.003,Medium,97,27 distinct usernames tried
+2017-12-17 11:32:22,2017-12-22 02:38:59,ssh,51.15.129.62,SSH brute force,T1110.001,Medium,96,3 distinct usernames tried
+2017-12-17 17:10:43,2017-12-22 21:59:17,ssh,27.72.43.14,Password spraying / user enumeration,T1110.003,Medium,94,50 distinct usernames tried
+2018-01-05 14:12:01,2018-01-05 14:46:34,ssh,139.59.209.18,Password spraying / user enumeration,T1110.003,Medium,92,29 distinct usernames tried
+2017-12-17 02:05:26,2017-12-17 02:08:59,ssh,122.70.145.45,SSH brute force,T1110.001,Medium,89,1 distinct usernames tried
+2017-12-11 00:34:05,2017-12-19 20:39:12,ssh,119.253.248.211,Password spraying / user enumeration,T1110.003,Medium,88,17 distinct usernames tried
+2017-12-21 10:25:18,2018-01-06 15:05:39,ssh,51.15.183.141,Password spraying / user enumeration,T1110.003,Medium,86,12 distinct usernames tried
+2017-12-10 09:12:48,2017-12-10 09:20:02,ssh,187.141.143.180,Password spraying / user enumeration,T1110.003,Medium,80,28 distinct usernames tried
+2017-12-11 18:42:12,2017-12-17 12:25:08,ssh,212.237.41.152,SSH brute force,T1110.001,Medium,79,7 distinct usernames tried
+2017-12-14 19:46:58,2017-12-15 12:25:33,ssh,173.239.228.96,Password spraying / user enumeration,T1110.003,Medium,79,38 distinct usernames tried
+2017-12-11 23:43:38,2017-12-23 07:48:41,ssh,202.92.128.175,Password spraying / user enumeration,T1110.003,Medium,77,77 distinct usernames tried
+2018-01-07 05:58:27,2018-01-07 06:07:57,ssh,113.195.145.79,SSH brute force,T1110.001,Medium,72,1 distinct usernames tried
+2017-12-16 15:14:10,2017-12-16 15:19:30,ssh,205.185.115.121,SSH brute force,T1110.001,Medium,71,5 distinct usernames tried
+2017-12-10 09:31:24,2017-12-14 16:37:36,ssh,104.192.3.34,SSH brute force,T1110.001,Medium,70,2 distinct usernames tried
+2017-12-16 17:55:47,2017-12-23 08:36:35,ssh,122.224.69.34,Password spraying / user enumeration,T1110.003,Medium,69,53 distinct usernames tried
+2017-12-16 17:43:47,2017-12-23 10:12:07,ssh,183.136.178.26,Password spraying / user enumeration,T1110.003,Medium,69,54 distinct usernames tried
+2017-12-13 08:57:23,2017-12-13 09:02:39,ssh,212.237.47.142,Password spraying / user enumeration,T1110.003,Medium,69,37 distinct usernames tried
+2017-12-16 17:43:29,2017-12-23 10:10:44,ssh,183.136.178.30,Password spraying / user enumeration,T1110.003,Medium,67,47 distinct usernames tried
+2017-12-16 18:01:26,2017-12-23 08:12:02,ssh,122.224.73.38,Password spraying / user enumeration,T1110.003,Medium,67,54 distinct usernames tried
+2017-12-22 00:49:30,2017-12-22 08:39:54,ssh,46.148.21.32,Password spraying / user enumeration,T1110.003,Medium,66,40 distinct usernames tried
+2017-12-10 07:51:15,2018-01-04 04:15:41,ssh,195.154.37.122,SSH brute force,T1110.001,Medium,66,2 distinct usernames tried
+2017-12-10 08:33:26,2018-01-07 06:22:42,ssh,103.207.39.212,SSH brute force,T1110.001,Medium,65,3 distinct usernames tried
+2017-12-13 14:36:28,2018-01-02 17:53:05,ssh,183.62.232.144,SSH brute force,T1110.001,Medium,64,1 distinct usernames tried
+2017-12-18 16:54:04,2017-12-23 10:04:54,ssh,51.15.129.122,SSH brute force,T1110.001,Medium,64,3 distinct usernames tried
+2017-12-14 03:12:52,2018-01-03 14:38:05,ssh,114.207.154.2,SSH brute force,T1110.001,Medium,63,9 distinct usernames tried
+2017-12-11 17:26:20,2017-12-11 17:30:50,ssh,118.97.104.142,Password spraying / user enumeration,T1110.003,Medium,63,25 distinct usernames tried
+2017-12-19 18:04:59,2017-12-19 18:07:25,ssh,58.217.157.177,Password spraying / user enumeration,T1110.003,Medium,63,25 distinct usernames tried
+2017-12-10 07:42:51,2017-12-23 10:06:56,ssh,183.136.162.51,Password spraying / user enumeration,T1110.003,Medium,63,18 distinct usernames tried
+2017-12-12 04:26:07,2017-12-12 04:30:07,ssh,203.158.215.184,Password spraying / user enumeration,T1110.003,Medium,63,25 distinct usernames tried
+2018-01-04 04:02:25,2018-01-04 04:05:55,ssh,183.196.29.120,Password spraying / user enumeration,T1110.003,Medium,62,20 distinct usernames tried
+2017-12-14 11:33:17,2018-01-07 10:30:24,ssh,118.186.36.50,Password spraying / user enumeration,T1110.003,Medium,62,21 distinct usernames tried
+2017-12-19 08:10:44,2017-12-19 08:13:22,ssh,125.65.165.70,Password spraying / user enumeration,T1110.003,Medium,62,38 distinct usernames tried
+2017-12-11 17:16:35,2017-12-11 17:25:03,ssh,82.200.65.218,Password spraying / user enumeration,T1110.003,Medium,62,24 distinct usernames tried
+2017-12-18 19:44:09,2017-12-18 19:46:54,ssh,103.224.166.40,Password spraying / user enumeration,T1110.003,Medium,61,18 distinct usernames tried
+2017-12-12 23:54:22,2017-12-12 23:59:17,ssh,158.140.138.225,Password spraying / user enumeration,T1110.003,Medium,61,18 distinct usernames tried
+2017-12-16 11:33:46,2017-12-16 11:40:38,ssh,66.171.88.199,Password spraying / user enumeration,T1110.003,Medium,61,18 distinct usernames tried
+2018-01-02 16:09:29,2018-01-02 16:15:42,ssh,190.196.234.141,Password spraying / user enumeration,T1110.003,Medium,61,18 distinct usernames tried
+2018-01-04 11:25:03,2018-01-04 11:30:35,ssh,94.167.233.38,Password spraying / user enumeration,T1110.003,Medium,61,18 distinct usernames tried
+2018-01-04 01:24:55,2018-01-04 01:30:57,ssh,187.119.142.14,Password spraying / user enumeration,T1110.003,Medium,61,18 distinct usernames tried
+2018-01-04 10:44:18,2018-01-04 10:48:40,ssh,118.96.253.193,Password spraying / user enumeration,T1110.003,Medium,61,18 distinct usernames tried
+2017-12-14 05:24:13,2017-12-14 05:28:46,ssh,132.147.49.216,Password spraying / user enumeration,T1110.003,Medium,61,18 distinct usernames tried
+2017-12-10 09:18:30,2017-12-22 14:58:25,ssh,103.207.39.16,SSH brute force,T1110.001,Medium,60,3 distinct usernames tried
+2017-12-30 00:34:06,2018-01-07 12:11:29,ssh,51.15.193.10,SSH brute force,T1110.001,Medium,60,3 distinct usernames tried
+2017-12-16 17:44:02,2017-12-23 10:07:32,ssh,183.136.169.234,Password spraying / user enumeration,T1110.003,Medium,59,42 distinct usernames tried
+2017-12-21 07:26:03,2017-12-21 14:23:27,ssh,93.190.138.107,Password spraying / user enumeration,T1110.003,Medium,58,17 distinct usernames tried
+2017-12-11 01:41:44,2018-01-06 20:47:00,ssh,60.172.229.172,SSH brute force,T1110.001,Medium,56,5 distinct usernames tried
+2017-12-10 09:07:58,2017-12-12 07:33:57,ssh,185.190.58.151,SSH brute force,T1110.001,Medium,55,3 distinct usernames tried
+2017-12-15 07:08:49,2018-01-05 17:11:59,ssh,61.153.56.30,SSH brute force,T1110.001,Medium,54,3 distinct usernames tried
+2017-12-29 23:36:23,2017-12-29 23:43:54,ssh,218.65.30.134,SSH brute force,T1110.001,Medium,54,1 distinct usernames tried
+2017-12-23 08:27:09,2017-12-23 08:32:19,ssh,191.201.195.56,Password spraying / user enumeration,T1110.003,Medium,53,15 distinct usernames tried
+2017-12-14 09:23:28,2017-12-16 06:55:08,ssh,51.15.199.186,SSH brute force,T1110.001,Medium,52,3 distinct usernames tried
+2017-12-17 14:46:00,2017-12-17 14:53:18,ssh,116.196.86.246,SSH brute force,T1110.001,Medium,50,1 distinct usernames tried
+2018-01-04 07:39:55,2018-01-04 07:44:52,ssh,179.167.112.99,Password spraying / user enumeration,T1110.003,Medium,50,13 distinct usernames tried
+2018-01-04 04:13:12,2018-01-04 04:18:19,ssh,179.147.52.119,Password spraying / user enumeration,T1110.003,Medium,50,13 distinct usernames tried
+2017-12-17 02:03:28,2017-12-17 02:07:56,ssh,185.165.29.62,Password spraying / user enumeration,T1110.003,Medium,49,10 distinct usernames tried
+2017-12-30 19:01:13,2018-01-06 12:21:51,ssh,159.89.38.66,SSH brute force,T1110.001,Medium,48,9 distinct usernames tried
+2017-12-30 11:11:13,2018-01-07 04:29:59,ssh,103.79.142.55,SSH brute force,T1110.001,Medium,48,3 distinct usernames tried
+2017-12-17 16:36:02,2017-12-19 12:09:21,ssh,219.135.58.209,SSH brute force,T1110.001,Medium,48,1 distinct usernames tried
+2017-12-15 22:37:24,2017-12-18 07:48:15,ssh,218.84.173.202,SSH brute force,T1110.001,Medium,46,5 distinct usernames tried
+2017-12-15 16:01:47,2017-12-17 11:03:19,ssh,159.203.87.8,SSH brute force,T1110.001,Medium,45,8 distinct usernames tried
+2017-12-17 09:38:31,2017-12-17 09:41:51,ssh,103.207.39.38,Password spraying / user enumeration,T1110.003,Medium,45,31 distinct usernames tried
+2018-01-02 13:30:27,2018-01-02 13:33:17,ssh,103.89.89.221,Password spraying / user enumeration,T1110.003,Medium,45,31 distinct usernames tried
+2018-01-01 06:21:40,2018-01-01 06:23:20,ssh,119.146.200.74,Password spraying / user enumeration,T1110.003,Medium,44,13 distinct usernames tried
+2017-12-15 22:18:47,2018-01-06 16:23:02,ssh,210.13.64.18,SSH brute force,T1110.001,Medium,44,3 distinct usernames tried
+2017-12-16 17:44:40,2017-12-23 10:14:27,ssh,220.191.194.42,Password spraying / user enumeration,T1110.003,Medium,41,39 distinct usernames tried
+2017-12-14 03:57:45,2017-12-16 01:28:55,ssh,51.15.220.221,SSH brute force,T1110.001,Medium,40,3 distinct usernames tried
+2017-12-16 17:45:05,2017-12-20 00:02:31,ssh,60.191.229.146,Password spraying / user enumeration,T1110.003,Medium,40,39 distinct usernames tried
+2017-12-16 17:55:17,2017-12-20 00:02:31,ssh,220.189.210.211,Password spraying / user enumeration,T1110.003,Medium,40,40 distinct usernames tried
+2017-12-16 18:31:07,2017-12-20 00:30:41,ssh,115.233.91.242,Password spraying / user enumeration,T1110.003,Medium,40,39 distinct usernames tried
+2017-12-16 18:20:44,2017-12-20 00:11:03,ssh,115.233.91.246,Password spraying / user enumeration,T1110.003,Medium,40,39 distinct usernames tried
+2017-12-19 15:22:07,2017-12-22 18:45:16,ssh,58.218.213.45,SSH brute force,T1110.001,Medium,38,2 distinct usernames tried
+2017-12-11 12:59:27,2018-01-03 13:11:21,ssh,123.150.200.121,SSH brute force,T1110.001,Medium,36,3 distinct usernames tried
+2017-12-10 22:15:01,2018-01-07 10:26:19,ssh,58.53.219.75,SSH brute force,T1110.001,Medium,36,2 distinct usernames tried
+2017-12-14 06:34:56,2017-12-14 06:37:28,ssh,94.229.73.156,SSH brute force,T1110.001,Medium,35,9 distinct usernames tried
+2017-12-10 14:59:44,2017-12-15 15:56:14,ssh,61.143.3.203,Password spraying / user enumeration,T1110.003,Medium,35,35 distinct usernames tried
+2017-12-12 13:30:36,2018-01-07 11:04:31,ssh,103.207.36.21,SSH brute force,T1110.001,Medium,34,1 distinct usernames tried
+2017-12-10 08:08:43,2017-12-16 01:53:48,ssh,175.102.13.6,Password spraying / user enumeration,T1110.003,Medium,34,15 distinct usernames tried
+2017-12-30 13:03:36,2018-01-02 16:47:53,ssh,172.96.142.155,SSH brute force,T1110.001,Medium,33,5 distinct usernames tried
+2017-12-17 12:07:57,2017-12-17 12:10:56,ssh,192.151.237.154,SSH brute force,T1110.001,Medium,32,1 distinct usernames tried
+2017-12-12 19:16:24,2017-12-22 22:58:00,ssh,103.79.141.173,SSH brute force,T1110.001,Medium,31,3 distinct usernames tried
+2017-12-11 16:51:10,2018-01-03 23:44:57,ssh,223.68.134.29,SSH brute force,T1110.001,Medium,30,5 distinct usernames tried
+2017-12-30 01:09:52,2018-01-07 16:06:45,ssh,212.47.252.220,SSH brute force,T1110.001,Medium,30,2 distinct usernames tried
+2017-12-16 21:22:18,2017-12-21 08:12:34,ssh,209.250.241.56,Password spraying / user enumeration,T1110.003,Medium,30,12 distinct usernames tried
+2017-12-10 07:11:44,2017-12-14 15:39:26,ssh,202.100.179.208,Password spraying / user enumeration,T1110.003,Medium,29,22 distinct usernames tried
+2017-12-12 13:44:14,2017-12-12 13:46:42,ssh,209.92.176.24,Password spraying / user enumeration,T1110.003,Medium,29,10 distinct usernames tried
+2017-12-30 01:52:25,2018-01-06 19:53:01,ssh,212.47.249.39,SSH brute force,T1110.001,Medium,28,3 distinct usernames tried
+2018-01-01 04:10:10,2018-01-07 01:47:11,ssh,219.151.22.59,SSH brute force,T1110.001,Medium,28,4 distinct usernames tried
+2017-12-22 10:09:40,2017-12-22 18:06:43,ssh,103.207.39.67,Password spraying / user enumeration,T1110.003,Medium,27,11 distinct usernames tried
+2017-12-12 07:43:27,2018-01-06 00:50:30,ssh,122.194.76.132,SSH brute force,T1110.001,Medium,27,5 distinct usernames tried
+2017-12-14 20:19:36,2018-01-01 13:51:29,ssh,103.89.91.230,SSH brute force,T1110.001,Medium,27,7 distinct usernames tried
+2018-01-06 05:26:46,2018-01-06 11:03:45,ssh,111.7.161.106,SSH brute force,T1110.001,Medium,27,2 distinct usernames tried
+2017-12-10 07:27:52,2017-12-10 07:28:51,ssh,112.95.230.3,SSH brute force,T1110.001,Medium,26,3 distinct usernames tried
+2018-01-05 08:27:47,2018-01-05 08:29:39,ssh,80.82.65.152,Password spraying / user enumeration,T1110.003,Medium,25,14 distinct usernames tried
+2017-12-20 16:19:06,2017-12-23 10:12:41,ssh,183.136.178.22,Password spraying / user enumeration,T1110.003,Medium,25,11 distinct usernames tried
+2017-12-19 12:52:24,2017-12-19 12:54:21,ssh,159.89.16.221,SSH brute force,T1110.001,Medium,25,8 distinct usernames tried
+2017-12-14 03:01:23,2017-12-16 04:53:24,ssh,154.16.215.7,SSH brute force,T1110.001,Medium,25,3 distinct usernames tried
+2018-01-06 13:45:55,2018-01-07 17:07:13,ssh,185.165.29.69,SSH brute force,T1110.001,Medium,24,3 distinct usernames tried
+2018-01-03 22:46:18,2018-01-06 15:25:39,ssh,45.55.240.243,Password spraying / user enumeration,T1110.003,Medium,24,10 distinct usernames tried
+2018-01-01 21:58:27,2018-01-06 15:10:01,ssh,219.147.95.246,SSH brute force,T1110.001,Medium,24,2 distinct usernames tried
+2017-12-13 00:03:31,2017-12-13 05:08:05,ssh,51.15.223.51,SSH brute force,T1110.001,Medium,24,3 distinct usernames tried
+2017-12-31 14:17:27,2018-01-01 03:35:39,ssh,95.85.6.208,SSH brute force,T1110.001,Medium,22,9 distinct usernames tried
+2017-12-29 23:14:25,2018-01-07 12:26:01,ssh,212.47.254.64,SSH brute force,T1110.001,Medium,22,2 distinct usernames tried
+2018-01-06 05:34:53,2018-01-06 06:03:40,ssh,203.162.246.101,Password spraying / user enumeration,T1110.003,Medium,22,20 distinct usernames tried
+2017-12-10 14:56:05,2017-12-19 04:50:41,ssh,195.154.63.158,SSH brute force,T1110.001,Medium,22,2 distinct usernames tried
+2017-12-11 20:20:33,2018-01-04 13:43:39,ssh,103.79.141.133,SSH brute force,T1110.001,Medium,22,2 distinct usernames tried
+2017-12-21 08:36:36,2017-12-21 16:50:44,ssh,168.187.205.196,SSH brute force,T1110.001,Medium,22,3 distinct usernames tried
+2017-12-14 20:13:11,2018-01-05 09:46:58,ssh,195.154.45.62,Password spraying / user enumeration,T1110.003,Medium,21,10 distinct usernames tried
+2017-12-30 11:17:44,2018-01-07 12:28:14,ssh,212.47.235.87,SSH brute force,T1110.001,Medium,21,2 distinct usernames tried
+2017-12-30 08:55:07,2017-12-30 08:56:37,ssh,94.177.161.99,Password spraying / user enumeration,T1110.003,Medium,21,11 distinct usernames tried
+2017-12-30 04:22:35,2018-01-03 21:58:56,ssh,59.52.8.212,SSH brute force,T1110.001,Medium,21,1 distinct usernames tried
+2017-12-10 11:48:19,2017-12-22 07:45:40,ssh,121.14.7.244,SSH brute force,T1110.001,Medium,20,3 distinct usernames tried
+2017-12-12 14:08:01,2018-01-03 04:01:09,ssh,103.207.39.154,SSH brute force,T1110.001,Medium,20,4 distinct usernames tried
+2017-12-12 22:04:41,2018-01-05 06:50:32,ssh,163.172.227.16,SSH brute force,T1110.001,Medium,20,4 distinct usernames tried
+2017-12-20 11:52:09,2017-12-21 04:18:30,ssh,167.114.218.6,Password spraying / user enumeration,T1110.003,Medium,20,10 distinct usernames tried
+2017-12-11 11:54:44,2017-12-15 02:38:07,ssh,2.239.208.154,SSH brute force,T1110.001,Medium,20,7 distinct usernames tried
+2017-12-19 18:43:07,2017-12-19 18:45:14,ssh,218.69.245.219,SSH brute force,T1110.001,Medium,20,1 distinct usernames tried
