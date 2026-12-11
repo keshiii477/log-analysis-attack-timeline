@@ -19,3 +19,12 @@
 ## Challenges
 - Syslog timestamps contain no year, so the year was inferred and the December-to-January rollover had to be handled in code
 - The 14,594 invalid_user events and the failed_password events overlap in time (the same attempt can produce both), so they are counted as separate event types, not as separateLog parsing. The public Loghub OpenSSH dataset (655,147 lines covering about 28 days) was parsed with a custom Python script (parse_ssh.py). The script uses regular expressions to extract authentication events (failed passwords, invalid usernames and accepted passwords) and writes them to a structured CSV file containing the timestamp, process ID, event type, username and source IP. A total of 212,170 authentication events were extracted: 197,394 failed password attempts, 14,594 invalid user attempts and 182 accepted logins. Because syslog timestamps do not contain a year, the year 2017 was assumed (inferred from the file's modification date and the 28-day span), and the script increments the year at the December-to-January rollover. attacks
+- Wrote scripts/detect_ssh.py: groups failed logins by source IP, flags IPs with 20 or more failures, classifies as brute force (under 10 usernames, T1110.001) or password spraying (10 or more usernames, T1110.003), and checks for a later successful login from the same IP (T1078)
+- Detection result: 197,394 failed attempts from 1,007 unique IPs; 182 accepted logins from 42 unique IPs
+- 198 IPs flagged; 0 flagged IPs had a successful login afterwards
+- Top 10 attacking IPs account for 130,017 failed attempts (about 66% of all failures); top IP 59.63.188.30 made 28,766 attempts against 1 username between 2018-01-03 10:07 and 2018-01-05 12:22
+- Observation: 139.219.191.138 and 183.62.140.253 each made exactly 10,852 attempts across 51 usernames, which suggests the same tool or wordlist
+
+## Challenges (add)
+- Severity is based only on attempt volume (100 or more = High), so it does not account for the targeted account's privilege or the attacker's sophistication
+- A fixed threshold of 20 failures can miss slow ("low and slow") attackers; the 42 IPs with accepted logins were profiled separately for this reason
